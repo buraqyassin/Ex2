@@ -1,0 +1,79 @@
+.card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e1e1e1; /* Apple-style subtle border */
+  padding: 20px;
+  margin-bottom: 16px;
+
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04); /* very subtle depth */
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.card:hover {
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  transform: translateY(-2px);
+}
+
+
+.title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0;
+}
+
+.description {
+  font-size: 15px;
+  color: #555;
+  margin: 12px 0;
+  line-height: 1.5;
+}
+
+.actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.button {
+  background: #007aff;
+  border: none;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.link {
+  font-size: 14px;
+  color: #007aff;
+  text-decoration: none;
+}
+
+.summarizeButton {
+  margin-top: 12px;
+  background-color: #007aff; /* Apple blue */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: background-color 0.3s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+
+.summarizeButton:hover {
+  background-color: #005ecb;
+  opacity: 0.95;
+  transform: translateY(-1px);
+}
+
+.summarizeButton:active {
+  transform: translateY(0);
+}

@@ -1,0 +1,35 @@
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.toggle {
+  display: flex;
+  gap: 8px;
+}
+
+.toggleBtn {
+  background: #f5f5f7;
+  border: 1px solid #ddd;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.toggleBtn.active {
+  background: #007aff;
+  color: #fff;
+  border-color: #007aff;
+}
+
+.settingsLink {
+  font-size: 14px;
+  color: #007aff;
+  text-decoration: none;
+}
+
+.settingsLink:hover {
+  text-decoration: underline;
+}
